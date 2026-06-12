@@ -1,0 +1,8 @@
+2026-02-27 11:39:55,829 | INFO | EMP_payroll-app | Request Started: GET http://127.0.0.1:8000/docs
+2026-02-27 11:39:55,830 | INFO | EMP_payroll-app | Request Completed: GET http://127.0.0.1:8000/docs Status: 200 Time: 0.0017s
+2026-02-27 11:39:56,095 | INFO | EMP_payroll-app | Request Started: GET http://127.0.0.1:8000/openapi.json
+2026-02-27 11:39:56,260 | INFO | EMP_payroll-app | Request Completed: GET http://127.0.0.1:8000/openapi.json Status: 200 Time: 0.1654s
+2026-02-27 11:40:07,735 | INFO | EMP_payroll-app | Request Started: GET http://127.0.0.1:8000/employee/
+2026-02-27 11:40:07,738 | INFO | EMP_payroll-app | Fetching all employees
+2026-02-27 11:40:08,110 | INFO | EMP_payroll-app | Total employees fetched: 0
+2026-02-27 11:40:08,112 | INFO | EMP_payroll-app | Request Completed: GET http://127.0.0.1:8000/employee/ Status: 200 Time: 0.3774s
